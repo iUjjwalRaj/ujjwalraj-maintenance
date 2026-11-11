@@ -1,0 +1,20 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cloudflare / Wrangler
+.wrangler/
+.dev.vars
+.dev.vars.*
+wrangler.toml.bak
+
+# Secrets & Environment
+.env
+.env.*
+
+# Dependencies & Logs
+node_modules/
+npm-debug.log*
+*.log
