@@ -41,4 +41,10 @@ npx wrangler deploy
 
 ## Replacing Later
 
-When the new portfolio is ready, remove or reassign the `ujjwalraj.online` custom domain route from this Worker (or deploy the new portfolio directly onto `ujjwalraj.online`) without touching `archive001.ujjwalraj.online`.
+This Worker serves `ujjwalraj.online/*` via a Cloudflare Worker Route (`wrangler.jsonc`), leaving `archive001.ujjwalraj.online` on the separate `myportfolioweb` Pages project completely untouched.
+
+When the new portfolio is ready:
+
+1. Remove the `ujjwalraj.online/*` route from this Worker (in `wrangler.jsonc` or the Cloudflare Dashboard under Workers Routes).
+2. Point `ujjwalraj.online` to the new portfolio deployment (updating or removing the legacy apex DNS record if switching to a Worker Custom Domain).
+
